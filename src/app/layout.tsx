@@ -23,6 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://francisco-junior-portfolio.vercel.app"),
   title: "Francisco Junior — Full-Stack Software Engineer | Portfólio",
   description:
     "Portfólio oficial de Francisco Junior (junior007x9). 57 projetos publicados na Vercel e 36 repositórios públicos no GitHub: SaaS multi-tenant, plataformas 3D, marketplaces, apps mobile e GovTech.",
@@ -42,8 +43,16 @@ export const metadata: Metadata = {
     title: "Francisco Junior — Full-Stack Software Engineer",
     description:
       "SaaS multi-tenant, plataformas 3D, marketplaces com domínio próprio, apps mobile e sistemas GovTech em produção.",
+    url: "https://francisco-junior-portfolio.vercel.app",
+    siteName: "Francisco Junior — Portfólio",
     type: "website",
     locale: "pt_BR",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Francisco Junior — Full-Stack Software Engineer",
+    description:
+      "SaaS multi-tenant, plataformas 3D, marketplaces com domínio próprio, apps mobile e sistemas GovTech em produção.",
   },
 };
 
