@@ -11,7 +11,6 @@ const CATEGORIES: ("Todos" | ProjectCategory)[] = [
   "E-commerce & Negócios",
   "Web & Institucional",
   "Apps & Real-Time",
-  "GovTech",
   "Open Source & Lab",
 ];
 

@@ -527,42 +527,6 @@ export const PROJECTS: PortfolioProject[] = [
     stack: ["Next.js", "Supabase", "Framer Motion", "Express", "TypeScript"],
     accent: "#6D28D9",
   },
-  {
-    id: "magic-estudio",
-    title: "Magic Estúdio",
-    tagline: "Gestão Financeira e Agenda para Estúdio",
-    description:
-      "Sistema web de controle de agenda e movimentação financeira voltado à rotina operacional de estúdios criativos e de serviços.",
-    highlights: [
-      "Integração prática entre agenda de atendimentos e controle financeiro",
-      "Interface responsiva publicada na Vercel",
-    ],
-    category: "SaaS & ERPs",
-    source: "vercel",
-    year: "2026",
-    period: "Dez 2026",
-    liveUrl: "https://magic-studio-web-junins21s-projects.vercel.app",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    accent: "#9333EA",
-  },
-  {
-    id: "conecta-mais",
-    title: "ConectaMais",
-    tagline: "Plataforma de Gestão de Eleitores e Mobilização",
-    description:
-      "Sistema web focado em organização de base, cadastro estruturado e coordenação de ações de mobilização comunitária.",
-    highlights: [
-      "Organização centralizada de contatos e demandas de campo",
-      "Acesso rápido via navegador em qualquer dispositivo",
-    ],
-    category: "GovTech",
-    source: "vercel",
-    year: "2026",
-    period: "Ago – Out 2026",
-    liveUrl: "https://conecta-mais-6niu-lovat.vercel.app",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    accent: "#0284C7",
-  },
 
   // === OPEN SOURCE & LAB ===
   {
